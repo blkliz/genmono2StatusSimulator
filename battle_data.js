@@ -627,7 +627,8 @@ const enemies = [
  { lv: 180,name: '納骨堂の爪牙',category: '(棺針盤)', attr: '魔', abi: '高揚', hp: 126900, atk: 8580, def: 3100 },
  { lv: 220,name: '納骨堂の葬神',category: '(棺針盤)', attr: '魔', abi: '高揚', hp: 404600, atk: 2000, def: 13000 },
  { lv: 'LVUP',name: '智天使',category: '(イベント限定レベルアップ討伐)', attr: '無', abi: '強打', hp: 1122, atk: 40, def: 68 },
- { lv: 160,name: '孟極',category: '(逢魔が刻)', attr: '獣', abi: '強打', hp: 207400, atk: 8540, def: 3040 }
+ { lv: 160,name: '孟極',category: '(逢魔が刻)', attr: '獣', abi: '強打', hp: 207400, atk: 8540, def: 3040 },
+ { lv: 210,name: 'ヴァンピール',category: '(逢魔が刻)', attr: '魔', abi: '高揚', hp: 239000, atk: 16500, def: 6000 }
 
 // データ総入れ替えの際は末尾カンマ削除忘れずに。
 // データ追加の際は前回末尾にカンマがない事を忘れずに。
